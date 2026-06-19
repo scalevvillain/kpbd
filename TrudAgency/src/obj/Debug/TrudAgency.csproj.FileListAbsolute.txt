@@ -1,0 +1,16 @@
+C:\Users\Admin\OneDrive\Desktop\TrudAgency_Никитченко_исправленный\TrudAgency_done\src\bin\Debug\TrudAgency.exe.config
+C:\Users\Admin\OneDrive\Desktop\TrudAgency_Никитченко_исправленный\TrudAgency_done\src\bin\Debug\TrudAgency.exe
+C:\Users\Admin\OneDrive\Desktop\TrudAgency_Никитченко_исправленный\TrudAgency_done\src\bin\Debug\TrudAgency.pdb
+C:\Users\Admin\OneDrive\Desktop\TrudAgency_Никитченко_исправленный\TrudAgency_done\src\obj\Debug\TrudAgency.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Desktop\TrudAgency_Никитченко_исправленный\TrudAgency_done\src\obj\Debug\TrudAgency.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\TrudAgency_Никитченко_исправленный\TrudAgency_done\src\obj\Debug\TrudAgency.exe
+C:\Users\Admin\OneDrive\Desktop\TrudAgency_Никитченко_исправленный\TrudAgency_done\src\obj\Debug\TrudAgency.pdb
+C:\Users\Admin\OneDrive\Desktop\TrudAgency_Никитченко_исправленный\TrudAgency_done\src\obj\Debug\TrudAgency.exe.config
+C:\Users\Admin\OneDrive\Desktop\бИЦ-241_Никитченко_КП\TrudAgency\src\bin\Debug\TrudAgency.exe.config
+C:\Users\Admin\OneDrive\Desktop\бИЦ-241_Никитченко_КП\TrudAgency\src\bin\Debug\TrudAgency.exe
+C:\Users\Admin\OneDrive\Desktop\бИЦ-241_Никитченко_КП\TrudAgency\src\bin\Debug\TrudAgency.pdb
+C:\Users\Admin\OneDrive\Desktop\бИЦ-241_Никитченко_КП\TrudAgency\src\obj\Debug\TrudAgency.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Desktop\бИЦ-241_Никитченко_КП\TrudAgency\src\obj\Debug\TrudAgency.exe.config
+C:\Users\Admin\OneDrive\Desktop\бИЦ-241_Никитченко_КП\TrudAgency\src\obj\Debug\TrudAgency.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\бИЦ-241_Никитченко_КП\TrudAgency\src\obj\Debug\TrudAgency.exe
+C:\Users\Admin\OneDrive\Desktop\бИЦ-241_Никитченко_КП\TrudAgency\src\obj\Debug\TrudAgency.pdb
